@@ -1,7 +1,7 @@
 import SwaggerParser from "@apidevtools/swagger-parser";
 import type { OpenAPI } from "openapi-types";
 
-const COMMIT = "4d4c0c37d73f057fa2ed1a3cb2918aa91538a38d";
+const COMMIT = "194ec6f335455631b89ae8d33a1ceb991831076b";
 
 let schema: OpenAPI.Document | undefined;
 
